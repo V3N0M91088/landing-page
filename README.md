@@ -1,0 +1,1 @@
+the project is for creating a landing page appropriate as the one provided in the picture
